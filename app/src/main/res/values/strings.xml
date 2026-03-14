@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Calculadora</string>
+    <string name="strNumeroUno">Digite un Numero</string>
+    <string name="strNumeroDos">Digite un Numero</string>
+    <string name="strResultado">Resultado</string>
+    <string name="strSumar">Sumar</string>
+    <string name="strRestar">Restar</string>
+    <string name="strMultiplicar">Multiplicar</string>
+    <string name="strDividir">Dividir</string>
+</resources>
